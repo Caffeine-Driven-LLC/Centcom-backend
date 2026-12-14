@@ -20,6 +20,6 @@
     "@centcom/contracts": "workspace:*",
     "@centcom/core": "workspace:*",
     "@centcom/db": "workspace:*",
-    "kysely": "0.29.6"
+    "kysely": "0.29.9"
   }
 }
